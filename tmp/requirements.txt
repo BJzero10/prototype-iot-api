@@ -1,0 +1,7 @@
+fastapi
+websockets
+a2wsgi
+sqlmodel
+python-socketio
+tzdata
+python-dateutil

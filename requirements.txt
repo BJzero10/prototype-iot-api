@@ -1,0 +1,4 @@
+fastapi
+websockets
+a2wsgi
+sqlmodel
